@@ -1,0 +1,8 @@
+a = input("mi nombre es")
+b = input("tengo")
+c = input("mi comida favorita es")
+d = input("que gusto que seas")
+print("Jesus",a)
+print("10 años",b)
+print("la pizza",c)
+print("boxeador",d)
